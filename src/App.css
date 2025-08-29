@@ -1,0 +1,286 @@
+/* General Styles */
+body {
+    margin: 0;
+}
+
+.app-container {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom right, #E6E6FA, #D8BFD8);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px; /* Increased padding for overall spacing */
+}
+
+/* Header Styles */
+.app-header {
+    background: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    width: 100%;
+    max-width: 900px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+    display: flex; /* Use flexbox for centering */
+    justify-content: center; /* Center content horizontally */
+}
+
+.app-header-content {
+    padding: 15px;
+}
+
+.app-header-title {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.app-header-title-cell {
+    color: #9370DB;
+}
+
+.app-header-description {
+    font-size: 1.2em;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Main Content Styles */
+.app-main {
+    width: 100%;
+    max-width: 900px;
+    flex-grow: 1;
+}
+
+.app-content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    align-items: stretch; /* Make sections the same height */
+}
+
+/* Data Upload Styles */
+.app-data-upload {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    margin-right: 20px;
+}
+
+.app-data-upload:hover {
+    transform: translateY(-5px);
+}
+
+/* Model Selection Styles */
+.app-model-selection {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 48%;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-model-selection:hover {
+    transform: translateY(-5px);
+}
+
+/* Section Title Styles */
+.app-section-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.app-section-title span {
+    margin-right: 8px;
+    font-size: 1.2em;
+}
+
+/* Upload Area Styles */
+.app-upload-area {
+    border: 2px dashed #999;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+}
+
+.app-upload-text {
+    font-size: 1.3em;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.app-upload-subtext {
+    font-size: 1em;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.app-upload-subtext-small {
+    font-size: 0.8em;
+    color: #999;
+}
+
+/* Model Buttons Styles */
+.app-model-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.app-model-button {
+    background-color: #F0F0F0;
+    color: black;
+    padding: 15px 25px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-align: center;
+}
+
+.app-model-button:hover {
+    background-color: #E0E0E0;
+    transform: translateY(-3px);
+}
+
+.app-model-button-selected {
+    background-color: #9370DB;
+    color: white;
+}
+
+/* System Status Styles */
+.app-system-status {
+    background: rgba(255, 255, 255, 0.8); /* Add background color */
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 30px; /* Add padding */
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 30px;
+}
+
+.app-status-message {
+    font-size: 1.1em;
+    color: #666;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Train Button Styles */
+.app-train-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.app-train-button:hover {
+    background-color: #367C39;
+    transform: translateY(-3px);
+}
+
+.app-train-button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* Footer Styles */
+.app-footer {
+    background: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    width: 100%;
+    max-width: 900px;
+    padding: 20px;
+    text-align: center;
+}
+
+.app-footer-content {
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(20px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.app-header {
+    animation: fadeIn 1s ease-out, slideIn 0.5s ease-out;
+}
+
+.app-main {
+    animation: fadeIn 1s ease-out, slideIn 0.7s ease-out;
+}
+
+.app-footer {
+    animation: fadeIn 1s ease-out, slideIn 0.5s ease-out;
+}
+
+/* Specific adjustments for visual match */
+
+/* Upload Area Icon */
+.app-upload-area span {
+    font-size: 4em;
+    color: #BBB;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Model Buttons */
+.app-model-button {
+    padding: 15px;
+    font-size: 1em;
+}
+
+/* Status Message */
+.app-status-message {
+    font-size: 1em;
+}
+
+/* Section Titles */
+.app-section-title {
+    font-size: 1.5em;
+}
