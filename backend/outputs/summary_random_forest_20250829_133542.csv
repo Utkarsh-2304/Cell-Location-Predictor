@@ -1,0 +1,12 @@
+Metric,Value
+Model_Type,random_forest
+Total_Test_Samples,30
+Mean_Distance_Error_Meters,3.527073648989776
+Median_Distance_Error_Meters,2.3723400431291175
+Min_Distance_Error_Meters,2.2168663774551858e-08
+Max_Distance_Error_Meters,17.944526116355238
+Std_Distance_Error_Meters,4.4250083000315446
+95th_Percentile_Distance_Error_Meters,12.2250951407765
+Mean_Latitude_Error,3.1735714127615705e-05
+Mean_Longitude_Error,1.7037106744055563e-06
+Number_of_Features_Used,15
